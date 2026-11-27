@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.00</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>PADGen</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description, or PAD, is a data set that allows software authors to provide product descriptions and specifications to online sources in a standard way. To find out more go to https://www.asp-shareware.org/pad/</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>MR TUFAJJOL</Company_Name>
+    <Author_First_Name>Md Tufajjol Ahmed</Author_First_Name>
+    <Author_Last_Name>Dalim</Author_Last_Name>
+    <Author_Email>mdtufajjol2003@gmail.com</Author_Email>
+    <Company_WebSite_URL>https://mrtufajjol.cc.cd</Company_WebSite_URL>
+    <Contact_Info>mdtufajjol2003@gmail.com</Contact_Info>
+    <Company_Address_1>Balaganj, Sylhet</Company_Address_1>
+    <Company_Country>Bangladesh</Company_Country>
+    <Company_Phone>+8801733055335</Company_Phone>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Noor</Program_Name>
+    <Program_Version>2.1</Program_Version>
+    <Program_Release_Month>11</Program_Release_Month>
+    <Program_Release_Day>27</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0</Program_Cost_Dollars>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Category>Lifestyle</Program_Category>
+    <Program_Language>English</Program_Language>
+    <Program_OS_Support>Android</Program_OS_Support>
+    <Program_System_Requirements>Android 7.0 or later</Program_System_Requirements>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_Char_Desc_45>Prayer times, Quran, duas, Qibla and Zakat.</Program_Char_Desc_45>
+    <Program_Char_Desc_80>Prayer times, Quran, duas, Qibla and Zakat calculator — all in one app.</Program_Char_Desc_80>
+    <Program_Char_Desc_250>Noor is an Islamic app with prayer times by district/city, Quran, duas, dhikr, Asmaul Husna, Qibla compass, Zakat calculator and Hadith — works offline, with Bengali and English UI.</Program_Char_Desc_250>
+    <Program_Char_Desc_450>Noor is an Islamic app with prayer times by district/city, Quran, duas, dhikr, Asmaul Husna, Qibla compass, Zakat calculator and Hadith — works offline, with Bengali and English UI. Prayer times follow the user's location, with reminders and adhan notifications, a prayer tracker, nearby mosques, and a Qibla compass.</Program_Char_Desc_450>
+    <Program_Char_Desc_2000>Noor is an Islamic app with prayer times by district/city, Quran, duas, dhikr, Asmaul Husna, Qibla compass, Zakat calculator and Hadith — works offline, with Bengali and English UI. Prayer times follow the user's location, with reminders and adhan notifications, a prayer tracker, nearby mosques, and a Qibla compass. The Quran reader includes Bengali and English meanings, bookmarks, and audio. Duas and dhikr come with a tasbih counter, and the app includes a Zakat and Fitra calculator, Hadith collections, Hajj and Umrah guidance, and the five pillars of Islam. Noor is free, works fully offline, and is made by independent developer MR TUFAJJOL from Sylhet, Bangladesh.</Program_Char_Desc_2000>
+    <Program_Keywords>islamic app, prayer times, quran, dua, dhikr, qibla, zakat, hadith, namaz, bangla</Program_Keywords>
+    <Program_File_Size_Bytes>13377473</Program_File_Size_Bytes>
+    <Program_File_Size_K>13064</Program_File_Size_K>
+    <Program_File_Size_MB>12.76</Program_File_Size_MB>
+    <Primary_Download_URL>https://mrtufajjol.cc.cd/download.php?id=749555375cc3</Primary_Download_URL>
+    <Alternate_Download_URL>https://github.com/tufajjol2003/noor/releases/tag/v2.1</Alternate_Download_URL>
+    <Program_Icon_URL>https://tufajjol2003.github.io/noor/noor-icon.png</Program_Icon_URL>
+    <Program_WebSite_URL>https://mrtufajjol.cc.cd</Program_WebSite_URL>
+    <Program_Contact_Email>mdtufajjol2003@gmail.com</Program_Contact_Email>
+    <Program_Privacy_Policy_URL>https://mrtufajjol.cc.cd/privacy-policy.html</Program_Privacy_Policy_URL>
+    <Program_Release_Notes>Version 2.1 update: filled icons on the bottom tabs and prayer strip, 6 unused images removed for a lighter app, and 29 English translation fixes (Tonight, Dhikr, Adhan, Al-Majeed and more).</Program_Release_Notes>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Char_Desc_45>Prayer times, Quran, duas, Qibla and Zakat.</Char_Desc_45>
+      <Char_Desc_80>Prayer times, Quran, duas, Qibla and Zakat calculator — all in one app.</Char_Desc_80>
+      <Char_Desc_250>Noor is an Islamic app with prayer times by district/city, Quran, duas, dhikr, Asmaul Husna, Qibla compass, Zakat calculator and Hadith — works offline, with Bengali and English UI.</Char_Desc_250>
+      <Char_Desc_450>Noor is an Islamic app with prayer times by district/city, Quran, duas, dhikr, Asmaul Husna, Qibla compass, Zakat calculator and Hadith — works offline, with Bengali and English UI. Prayer times follow the user's location, with reminders and adhan notifications, a prayer tracker, nearby mosques, and a Qibla compass.</Char_Desc_450>
+      <Char_Desc_2000>Noor is an Islamic app with prayer times by district/city, Quran, duas, dhikr, Asmaul Husna, Qibla compass, Zakat calculator and Hadith — works offline, with Bengali and English UI. Prayer times follow the user's location, with reminders and adhan notifications, a prayer tracker, nearby mosques, and a Qibla compass. The Quran reader includes Bengali and English meanings, bookmarks, and audio. Duas and dhikr come with a tasbih counter, and the app includes a Zakat and Fitra calculator, Hadith collections, Hajj and Umrah guidance, and the five pillars of Islam. Noor is free, works fully offline, and is made by independent developer MR TUFAJJOL from Sylhet, Bangladesh.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+</XML_DIZ_INFO>
